@@ -1,0 +1,15 @@
+2026-12-04 13:39:22,020 [INFO] clients.api_client: GET https://jsonplaceholder.typicode.com/posts/1 | keys: []
+2026-12-04 13:39:22,021 [INFO] clients.api_client: 503 https://jsonplaceholder.typicode.com/posts/1
+2026-12-04 13:39:22,021 [INFO] utils.timing: [TIMING] _request - 0.000s
+2026-12-04 13:39:22,021 [WARNING] utils.retry: _request: попытка 1/3вернула 503
+2026-12-04 13:39:22,021 [INFO] utils.retry: _request: повтор через 1.29с
+2026-12-04 13:39:22,021 [INFO] clients.api_client: GET https://jsonplaceholder.typicode.com/posts/1 | keys: []
+2026-12-04 13:39:22,021 [INFO] clients.api_client: 503 https://jsonplaceholder.typicode.com/posts/1
+2026-12-04 13:39:22,022 [INFO] utils.timing: [TIMING] _request - 0.000s
+2026-12-04 13:39:22,022 [WARNING] utils.retry: _request: попытка 2/3вернула 503
+2026-12-04 13:39:22,022 [INFO] utils.retry: _request: повтор через 2.72с
+2026-12-04 13:39:22,022 [INFO] clients.api_client: GET https://jsonplaceholder.typicode.com/posts/1 | keys: []
+2026-12-04 13:39:22,022 [INFO] clients.api_client: 503 https://jsonplaceholder.typicode.com/posts/1
+2026-12-04 13:39:22,022 [INFO] utils.timing: [TIMING] _request - 0.000s
+2026-12-04 13:39:22,022 [WARNING] utils.retry: _request: попытка 3/3вернула 503
+2026-12-04 13:39:22,022 [ERROR] utils.retry: _request: все 3 попытки исчерпаны
