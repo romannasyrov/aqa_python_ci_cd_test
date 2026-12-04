@@ -21,6 +21,7 @@ def test_get_user(api_client):
         assert body["id"] == 1
         assert body["name"]
         assert body["email"]
+        assert 2 == 1
 
 
 @allure.feature("Posts")
