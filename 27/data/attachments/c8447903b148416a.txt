@@ -1,0 +1,7 @@
+2026-12-04 13:49:22,201 [INFO] clients.api_client: GET https://api.example.com/posts/1 | keys: []
+2026-12-04 13:49:22,202 [INFO] utils.timing: [TIMING] _request - 0.001s
+2026-12-04 13:49:22,202 [WARNING] utils.retry: _request: попытка 1/3 упала с ConnectionError
+2026-12-04 13:49:22,202 [INFO] utils.retry: _request: повтор через 1.14с
+2026-12-04 13:49:22,202 [INFO] clients.api_client: GET https://api.example.com/posts/1 | keys: []
+2026-12-04 13:49:22,203 [INFO] clients.api_client: 200 https://api.example.com/posts/1
+2026-12-04 13:49:22,203 [INFO] utils.timing: [TIMING] _request - 0.001s

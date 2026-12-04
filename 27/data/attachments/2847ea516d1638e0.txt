@@ -1,0 +1,8 @@
+2026-12-04 13:49:22,234 [INFO] clients.api_client: GET https://jsonplaceholder.typicode.com/posts/1 | keys: []
+2026-12-04 13:49:22,234 [INFO] clients.api_client: 502 https://jsonplaceholder.typicode.com/posts/1
+2026-12-04 13:49:22,234 [INFO] utils.timing: [TIMING] _request - 0.001s
+2026-12-04 13:49:22,234 [WARNING] utils.retry: _request: попытка 1/3вернула 502
+2026-12-04 13:49:22,234 [INFO] utils.retry: _request: повтор через 1.01с
+2026-12-04 13:49:22,235 [INFO] clients.api_client: GET https://jsonplaceholder.typicode.com/posts/1 | keys: []
+2026-12-04 13:49:22,235 [INFO] clients.api_client: 200 https://jsonplaceholder.typicode.com/posts/1
+2026-12-04 13:49:22,235 [INFO] utils.timing: [TIMING] _request - 0.000s
